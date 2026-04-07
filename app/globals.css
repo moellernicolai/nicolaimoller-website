@@ -63,3 +63,14 @@ html {
   background-color: hsl(263 70% 50% / 0.3);
   color: hsl(0 0% 100%);
 }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
